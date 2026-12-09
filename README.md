@@ -1,5 +1,7 @@
 # Third-Party Janoshik COA Verification Checklist (HPLC / Mass Spectrometry)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025927.svg)](https://doi.org/10.5281/zenodo.25025927)
+
 Independent technical reference for verifying analytical Certificates of Analysis (COAs) issued by Janoshik Analytical for laboratory research compounds.
 
 - **Complete Visual Verification Guide:** [elitistpeptides.com/research-guides/how-to-verify-a-janoshik-coa](https://elitistpeptides.com/research-guides/how-to-verify-a-janoshik-coa)
@@ -15,3 +17,6 @@ Independent technical reference for verifying analytical Certificates of Analysi
 6. **Check for Edited Metadata:** Cross-check every numeric figure rendered on the third-party verification portal against any vendor-hosted PDF.
 
 *Analytical chemistry reference for research use only.*
+
+## Permanent Archival Mirrors
+- **CERN Zenodo DOI:** [https://doi.org/10.5281/zenodo.25025927](https://doi.org/10.5281/zenodo.25025927) ([Zenodo Record 25025927](https://zenodo.org/records/25025927))

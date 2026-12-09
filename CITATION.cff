@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this open reference dataset or study, please use the metadata below."
+title: "Analytical HPLC and Mass Spectrometry Third-Party COA Verification Checklist"
+type: dataset
+authors:
+  - family-names: "Giron"
+    given-names: "Matthew D."
+    name-suffix: "MBA"
+version: "2026.12"
+date-released: "2026-12-09"
+url: "https://elitistpeptides.com/research-guides/how-to-verify-a-janoshik-coa"
+repository-code: "https://github.com/Mattg940/janoshik-coa-verification-checklist"
+keywords:
+  - "hplc"
+  - "mass spectrometry"
+  - "certificate of analysis"
+  - "analytical chemistry"
+  - "quality verification"
+license: CC-BY-4.0
